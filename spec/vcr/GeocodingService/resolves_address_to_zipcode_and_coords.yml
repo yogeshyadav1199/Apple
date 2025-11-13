@@ -1,0 +1,40 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://nominatim.openstreetmap.org/search?accept-language=en&addressdetails=1&format=json&q=1600%20Pennsylvania%20Ave%20NW,%20Washington,%20DC
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - nginx
+      Date:
+      - Thu, 13 Nov 2025 09:58:31 GMT
+      Content-Type:
+      - application/json; charset=utf-8
+      Content-Length:
+      - '801'
+      Connection:
+      - keep-alive
+      Keep-Alive:
+      - timeout=20
+      Vary:
+      - accept-language
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        W3sicGxhY2VfaWQiOjQyMTI2NDI5MSwibGljZW5jZSI6IkRhdGEgwqkgT3BlblN0cmVldE1hcCBjb250cmlidXRvcnMsIE9EYkwgMS4wLiBodHRwOi8vb3NtLm9yZy9jb3B5cmlnaHQiLCJvc21fdHlwZSI6InJlbGF0aW9uIiwib3NtX2lkIjoxOTc2MTE4MiwibGF0IjoiMzguODk3NjM4NyIsImxvbiI6Ii03Ny4wMzY1NTI4IiwiY2xhc3MiOiJvZmZpY2UiLCJ0eXBlIjoiZ292ZXJubWVudCIsInBsYWNlX3JhbmsiOjMwLCJpbXBvcnRhbmNlIjowLjY4NjMzNTU5NzMxODM5NzcsImFkZHJlc3N0eXBlIjoib2ZmaWNlIiwibmFtZSI6IldoaXRlIEhvdXNlIiwiZGlzcGxheV9uYW1lIjoiV2hpdGUgSG91c2UsIDE2MDAsIFBlbm5zeWx2YW5pYSBBdmVudWUgTm9ydGh3ZXN0LCBEb3dudG93biwgV2FyZCAyLCBXYXNoaW5ndG9uLCBEaXN0cmljdCBvZiBDb2x1bWJpYSwgMjA1MDAsIFVuaXRlZCBTdGF0ZXMiLCJhZGRyZXNzIjp7Im9mZmljZSI6IldoaXRlIEhvdXNlIiwiaG91c2VfbnVtYmVyIjoiMTYwMCIsInJvYWQiOiJQZW5uc3lsdmFuaWEgQXZlbnVlIE5vcnRod2VzdCIsInN1YnVyYiI6IkRvd250b3duIiwiYm9yb3VnaCI6IldhcmQgMiIsImNpdHkiOiJXYXNoaW5ndG9uIiwic3RhdGUiOiJEaXN0cmljdCBvZiBDb2x1bWJpYSIsIklTTzMxNjYtMi1sdmw0IjoiVVMtREMiLCJwb3N0Y29kZSI6IjIwNTAwIiwiY291bnRyeSI6IlVuaXRlZCBTdGF0ZXMiLCJjb3VudHJ5X2NvZGUiOiJ1cyJ9LCJib3VuZGluZ2JveCI6WyIzOC44OTc0OTA0IiwiMzguODk3Nzk1OSIsIi03Ny4wMzY4NTQxIiwiLTc3LjAzNjI1MTciXX1d
+  recorded_at: Thu, 13 Nov 2025 09:58:31 GMT
+recorded_with: VCR 6.3.1

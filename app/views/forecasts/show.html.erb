@@ -1,0 +1,12 @@
+<h1>Forecast</h1>
+
+<p><strong>Zip Code:</strong> <%= @zipcode %></p>
+<p><strong>Current Temperature:</strong> <%= @forecast[:current_temp] %>°</p>
+<p><strong>High:</strong> <%= @forecast[:high] %>°</p>
+<p><strong>Low:</strong> <%= @forecast[:low] %>°</p>
+
+<% if @from_cache %>
+  <p style=\"color: green;\">(Served from cache in last 30 minutes)</p>
+<% end %>
+
+<p><%= link_to 'New Search', root_path %></p>

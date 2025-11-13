@@ -1,0 +1,14 @@
+<h1>Weather Forecast</h1>
+<%= form_with url: forecast_path, method: :post, local: true do |f| %>
+  <div>
+    <%= f.label :address, 'Enter Address' %><br>
+    <%= f.text_field :address, placeholder: 'e.g., 1600 Pennsylvania Ave NW, Washington, DC' %>
+  </div>
+  <div style=\"margin-top:8px;\">
+    <%= f.submit 'Get Forecast' %>
+  </div>
+<% end %>
+
+<% if flash[:alert].present? %>
+  <p style=\"color:red;\"><%= flash[:alert] %></p>
+<% end %>
